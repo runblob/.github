@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="runblob — AI image and video API" width="100%">
+  <img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/banner.svg" alt="runblob — AI image and video API" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://runblob.io"><img src="assets/btn-start.svg" alt="Get started" height="36"></a>
-  <a href="#models"><img src="assets/btn-models.svg" alt="All models" height="36"></a>
-  <a href="https://docs.runblob.io"><img src="assets/btn-docs.svg" alt="API docs" height="36"></a>
-  <a href="https://github.com/runblob/agent-skills"><img src="assets/btn-skills.svg" alt="Agent skills" height="36"></a>
-  <a href="https://t.me/runblob"><img src="assets/btn-telegram.svg" alt="Telegram" height="36"></a>
+  <a href="https://runblob.io"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-start.svg" alt="Get started" height="36"></a>
+  <a href="#models"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-models.svg" alt="All models" height="36"></a>
+  <a href="https://docs.runblob.io"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-docs.svg" alt="API docs" height="36"></a>
+  <a href="https://github.com/runblob/agent-skills"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-skills.svg" alt="Agent skills" height="36"></a>
+  <a href="https://t.me/runblob"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-telegram.svg" alt="Telegram" height="36"></a>
 </p>
 
 <p align="center">
@@ -59,6 +59,6 @@ Get a key at [runblob.io](https://runblob.io), then read the result from
 ---
 
 <p align="center">
-  <img src="assets/logo-3d-small.png" width="48" alt="runblob"><br>
+  <img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/logo-3d-small.png" width="48" alt="runblob"><br>
   <sub><a href="https://runblob.io">runblob.io</a> · <a href="https://docs.runblob.io">docs</a> · <a href="https://t.me/runblob">telegram</a></sub>
 </p>
