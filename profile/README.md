@@ -7,6 +7,7 @@
   <a href="#models"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-models.svg" alt="All models" height="36"></a>
   <a href="https://docs.runblob.io"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-docs.svg" alt="API docs" height="36"></a>
   <a href="https://github.com/runblob/agent-skills"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-skills.svg" alt="Agent skills" height="36"></a>
+  <a href="https://github.com/runblob/cli"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-cli.svg" alt="runblob CLI" height="36"></a>
   <a href="https://t.me/runblob"><img src="https://raw.githubusercontent.com/runblob/.github/main/profile/assets/btn-telegram.svg" alt="Telegram" height="36"></a>
 </p>
 
@@ -45,15 +46,20 @@ Get a key at [runblob.io](https://runblob.io), then read the result from
 
 ## For AI agents
 
-| | |
-|---|---|
-| **Agent skill** | `npx skills add https://github.com/runblob/agent-skills` — Claude Code, Cursor, Codex, Gemini CLI and 15+ more |
-| **MCP server** | `https://mcp.runblob.io/mcp` with your API key — generate, check prices and debug your integration from the agent |
+| Tool | Get it | What it does |
+|---|---|---|
+| **CLI** | `npx runblob mcp install` | Connects runblob MCP to every agent on your computer — Claude Code, Cursor, VS Code, Codex, Gemini CLI and more — and generates images and video from the terminal |
+| **MCP server** | `https://mcp.runblob.io` | Sign in with your runblob account (or use an API key): generate, check prices and debug your integration right from the agent |
+| **Agent skill** | `npx skills add https://github.com/runblob/agent-skills` | Teaches your agent to pick models, generate and write production-grade runblob integrations |
 
 ## Repositories
 
 | Repository | What it is |
 |---|---|
+| [**cli**](https://github.com/runblob/cli) | `npx runblob` — one-command MCP setup for every AI agent, plus image and video generation from the terminal |
+| [**agent-skills**](https://github.com/runblob/agent-skills) | Skill, Python and TypeScript clients, integration patterns and MCP setup for AI coding agents |
+
+---|---|
 | [**agent-skills**](https://github.com/runblob/agent-skills) | Skill, Python and TypeScript clients, integration patterns and MCP setup for AI coding agents |
 
 ---
